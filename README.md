@@ -63,10 +63,4 @@ The `Results` folder contains:
 
 The simulation generates six plots and exports CSV and MAT files containing the simulation results.
 
-## Limitations
 
-This project uses a simplified switching-level mathematical model. It does not include transistor-level device modelling, parasitic effects or hardware validation. Results are simulation-based.
-
-## Author
-
-Developed as an independent power electronics and digital control simulation project.
